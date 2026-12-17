@@ -1,12 +1,8 @@
-<p align="center">
-  <img src="./assets/banner-dark.svg#gh-dark-mode-only" alt="Liu Kai — Java Full-Stack Engineer" width="100%" />
-  <img src="./assets/banner-light.svg#gh-light-mode-only" alt="Liu Kai — Java Full-Stack Engineer" width="100%" />
-</p>
+![Liu Kai — Java Full-Stack Engineer](./assets/banner-dark.svg#gh-dark-mode-only)
+![Liu Kai — Java Full-Stack Engineer](./assets/banner-light.svg#gh-light-mode-only)
 
-<p align="center">
-  <a href="https://portfolio-bo6.pages.dev"><img src="https://readme-typing-svg.demolab.com/?lines=Hi%2C+I%27m+Liu+Kai+%F0%9F%91%8B;Java+Full-Stack+Engineer+%C2%B7+2026+Grad;Spring+Boot+%C2%B7+Spring+Cloud+%C2%B7+Vue+3;Turning+complex+rules+into+traceable+systems&center=true&width=720&height=100&color=2DD4BF&vCenter=true&size=22&pause=1500#gh-dark-mode-only" alt="Typing SVG" /></a>
-  <a href="https://portfolio-bo6.pages.dev"><img src="https://readme-typing-svg.demolab.com/?lines=Hi%2C+I%27m+Liu+Kai+%F0%9F%91%8B;Java+Full-Stack+Engineer+%C2%B7+2026+Grad;Spring+Boot+%C2%B7+Spring+Cloud+%C2%B7+Vue+3;Turning+complex+rules+into+traceable+systems&center=true&width=720&height=100&color=0F766E&vCenter=true&size=22&pause=1500#gh-light-mode-only" alt="Typing SVG" /></a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi%2C+I%27m+Liu+Kai+%F0%9F%91%8B;Java+Full-Stack+Engineer+%C2%B7+2026+Grad;Spring+Boot+%C2%B7+Spring+Cloud+%C2%B7+Vue+3;Turning+complex+rules+into+traceable+systems&center=true&width=880&height=100&color=2DD4BF&vCenter=true&size=24&pause=1500#gh-dark-mode-only)](https://portfolio-bo6.pages.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi%2C+I%27m+Liu+Kai+%F0%9F%91%8B;Java+Full-Stack+Engineer+%C2%B7+2026+Grad;Spring+Boot+%C2%B7+Spring+Cloud+%C2%B7+Vue+3;Turning+complex+rules+into+traceable+systems&center=true&width=880&height=100&color=0F766E&vCenter=true&size=24&pause=1500#gh-light-mode-only)](https://portfolio-bo6.pages.dev)
 
 ## 👨‍💻 关于我
 
@@ -192,7 +188,5 @@
   <sub>如果这些项目对你有帮助，欢迎点个 Star ⭐ · 2026 届求职中，欢迎联系</sub>
 </p>
 
-<p align="center">
-  <img src="./assets/footer-dark.svg#gh-dark-mode-only" alt="" width="100%" />
-  <img src="./assets/footer-light.svg#gh-light-mode-only" alt="" width="100%" />
-</p>
+![footer](./assets/footer-dark.svg#gh-dark-mode-only)
+![footer](./assets/footer-light.svg#gh-light-mode-only)
