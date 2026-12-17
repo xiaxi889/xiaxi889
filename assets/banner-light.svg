@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280" role="img" aria-label="Liu Kai — Java Full-Stack Engineer">
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E7F73"/>
+      <stop offset="1" stop-color="#6D5BD0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#14110E" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="280" fill="#FFFFFF"/>
+  <rect width="1280" height="280" fill="url(#grid)"/>
+  <ellipse cx="1020" cy="-30" rx="430" ry="240" fill="#2DD4BF" opacity=".2" filter="url(#blur)"/>
+  <ellipse cx="1230" cy="300" rx="360" ry="200" fill="#818CF8" opacity=".14" filter="url(#blur)"/>
+  <ellipse cx="40" cy="300" rx="320" ry="180" fill="#FFB27A" opacity=".14" filter="url(#blur)"/>
+
+  <!-- orbit portrait -->
+  <circle cx="1064" cy="138" r="82" fill="#FFFFFF" fill-opacity=".6" stroke="#14110E" stroke-opacity=".14"/>
+  <circle cx="1064" cy="138" r="64" fill="none" stroke="#14110E" stroke-opacity=".06" stroke-dasharray="2 6"/>
+  <path d="M 984.3 92 A 92 92 0 0 1 1048 47.4" fill="none" stroke="#0E7F73" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+  <path d="M 1110 58.3 A 92 92 0 0 1 1147.4 99.1" fill="none" stroke="#6D5BD0" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+  <path d="M 999 203.1 A 92 92 0 0 0 1025.1 221.4" fill="none" stroke="#E07A4E" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+  <text x="1064" y="153" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', serif" font-size="44" font-style="italic" letter-spacing="2" fill="#14110E">LK</text>
+
+  <g font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" fill="#14110E" text-anchor="middle">
+    <g>
+      <rect x="1035" y="30" width="58" height="28" rx="14" fill="#FFFFFF" fill-opacity=".92" stroke="#14110E" stroke-opacity=".18"/>
+      <text x="1064" y="49">Java</text>
+    </g>
+    <g>
+      <rect x="1130" y="124" width="76" height="28" rx="14" fill="#FFFFFF" fill-opacity=".92" stroke="#14110E" stroke-opacity=".18"/>
+      <text x="1168" y="143">Spring</text>
+    </g>
+    <g>
+      <rect x="930" y="124" width="56" height="28" rx="14" fill="#FFFFFF" fill-opacity=".92" stroke="#14110E" stroke-opacity=".18"/>
+      <text x="958" y="143">Vue</text>
+    </g>
+    <g>
+      <rect x="1028" y="220" width="72" height="28" rx="14" fill="#FFFFFF" fill-opacity=".92" stroke="#14110E" stroke-opacity=".18"/>
+      <text x="1064" y="239">MySQL</text>
+    </g>
+  </g>
+
+  <text x="84" y="86" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="5" fill="#0E7F73">PORTFOLIO · 2026</text>
+  <text x="84" y="160" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif SC', serif" font-size="92" letter-spacing="-1.5" fill="#14110E">Liu <tspan fill="url(#name)" font-style="italic">Kai</tspan></text>
+  <text x="84" y="202" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="19" fill="#4A443B">刘凯 · Java Full-Stack Engineer · 2026 Grad</text>
+  <text x="84" y="232" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="1.6" fill="#8A8377">SPRING BOOT · SPRING CLOUD · VUE 3 · DATA VISUALIZATION</text>
+</svg>
